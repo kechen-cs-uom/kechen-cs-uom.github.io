@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learning Speaker-Specific Characteristics with A Deep Neural Architecture | Ke Chen</title>
+<link rel="stylesheet" href="../includes/site.css">
+<link rel="canonical" href="https://kechen-cs-uom.github.io/publication/tnn2011_abs.html">
+</head><body class="paper-page" id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="site-shell">
+<header class="site-header">
+<a class="university-mark" href="https://www.manchester.ac.uk/"><img src="../includes/logo.png" alt="The University of Manchester" width="169" height="71"></a>
+<div class="site-identity"><a class="site-name" href="../index.html">Ke Chen’s Homepage</a><p><a href="https://www.cs.manchester.ac.uk/">Department of Computer Science</a></p></div>
+</header>
+<nav class="primary-nav" aria-label="Main navigation"><ul><li><a href="../index.html">Home</a></li><li><a href="../teaching.html">Teaching</a></li><li><a href="../research.html">Research Interests</a></li><li><a aria-current="location" href="../publications.html">Publications</a></li><li><a href="../activity.html">Activities</a></li><li><a href="../students.html">Research Students</a></li><li><a href="../contacts.html">Contact</a></li></ul></nav>
+<main id="main" tabindex="-1"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a><span aria-hidden="true">/</span><a href="../publications.html">Publications</a></nav>
+<article id="academic-content"><hr>
+<aside aria-label="Copyright notice">
+<b>NOTE</b>: These materials are made available for the timely dissemination of academic and technical work.
+Copyright and all other rights are reserved by the authors and/or other copyright holders.
+Personal use of these materials is permitted. Anyone using the materials or the information they contain
+is expected to comply with the applicable copyright terms and restrictions.
+</aside>
+<hr>
+
+<br>
+<hr>
+<h1><strong>
+Learning Speaker-Specific Characteristics with A Deep Neural Architecture
+</strong></h1>
+<hr>
+<br>
+<h2 class="section-label">ABSTRACT</h2>
+<br>
+
+Speech signals convey various yet mixed information ranging from linguistic to speaker-specific
+information. However, most of acoustic representations characterize
+all different kinds of information as whole, which could hinder either a speech or a speaker recognition system
+from producing a better performance. In this paper, we propose a novel deep neural architecture especially for
+learning speaker-specific characteristics from Mel-frequency cepstral coefficients,
+an acoustic representation commonly used in both speech and speaker recognition, which results
+in a speaker-specific overcomplete representation.
+In order to learn intrinsic speaker-specific characteristics, we come up with an objective
+function consisting of contrastive losses in terms of speaker similarity/dissimilarity
+and data reconstruction losses used as regularization to normalize the interference of non-speaker
+related information. Moreover, we employ a hybrid learning strategy for learning parameters of the deep neural
+networks; i.e., local yet greedy layer-wise unsupervised pretraining for initialization and global
+supervised learning for the ultimate discriminative goal. With four LDC and two non-English corpora,
+we demonstrate that our overcomplete representation is robust in characterizing various speakers, no matter whether
+their utterances have been used in training our deep neural architecture,
+and highly insensitive to text and languages spoken. Extensive comparative studies
+suggest that our approach yields favorite results in speaker verification
+and segmentation. Finally, we discuss several issues concerning our proposed approach.<br>
+<br>
+<hr>
+<div><p>Full text: <a href="tnn2011.pdf">tnn2011.pdf</a>.</p></div>
+<hr>
+
+</article>
+</main>
+<footer class="site-footer"><a href="#top">Back to top <span aria-hidden="true">↑</span></a></footer>
+</div></body></html>

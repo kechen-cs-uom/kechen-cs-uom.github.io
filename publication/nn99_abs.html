@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Improved Learning Algorithms for Mixture of Experts in Multiclass Classification | Ke Chen</title>
+<link rel="stylesheet" href="../includes/site.css">
+<link rel="canonical" href="https://kechen-cs-uom.github.io/publication/nn99_abs.html">
+</head><body class="paper-page" id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="site-shell">
+<header class="site-header">
+<a class="university-mark" href="https://www.manchester.ac.uk/"><img src="../includes/logo.png" alt="The University of Manchester" width="169" height="71"></a>
+<div class="site-identity"><a class="site-name" href="../index.html">Ke Chen’s Homepage</a><p><a href="https://www.cs.manchester.ac.uk/">Department of Computer Science</a></p></div>
+</header>
+<nav class="primary-nav" aria-label="Main navigation"><ul><li><a href="../index.html">Home</a></li><li><a href="../teaching.html">Teaching</a></li><li><a href="../research.html">Research Interests</a></li><li><a aria-current="location" href="../publications.html">Publications</a></li><li><a href="../activity.html">Activities</a></li><li><a href="../students.html">Research Students</a></li><li><a href="../contacts.html">Contact</a></li></ul></nav>
+<main id="main" tabindex="-1"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a><span aria-hidden="true">/</span><a href="../publications.html">Publications</a></nav>
+<article id="academic-content"><hr>
+<aside aria-label="Copyright notice">
+<b>NOTE</b>: These materials are made available for the timely dissemination of academic and technical work.
+Copyright and all other rights are reserved by the authors and/or other copyright holders.
+Personal use of these materials is permitted. Anyone using the materials or the information they contain
+is expected to comply with the applicable copyright terms and restrictions.
+</aside>
+<hr>
+
+<hr>
+<h1><strong>
+Improved Learning Algorithms for Mixture of Experts in Multiclass 
+Classification
+</strong></h1>
+<hr>
+<br>
+<h2 class="section-label">ABSTRACT</h2>
+<br>
+
+Mixture of experts (ME) is a modular neural network architecture
+for supervised learning. A double-loop Expectation-Maximization
+(EM) algorithm has been introduced to the ME architecture for adjusting
+the parameters and the iteratively reweighted least squares (IRLS)
+algorithm is used to perform maximization in the inner loop (Jordan &amp; 
+Jacobs, 1994). However, it is reported in literature that the IRLS 
+algorithm is of instability and the ME architecture trained by the EM 
+algorithm,  where the IRLS algorithm is used in the inner loop, often produces 
+the poor performance in multiclass classification. In this paper, the reason 
+of this instability is explored. We find out that due to  an implicitly imposed
+incorrect assumption on parameter independence in multiclass classification,
+an incomplete Hessian matrix is used in that IRLS algorithm. Based on this
+finding, we apply the Newton-Raphson method to the inner loop of the EM
+algorithm in the case of multiclass classification, where the exact Hessian
+matrix is adopted. To tackle the expensive computation of the Hessian matrix
+and its inverse, moreover, we propose an approximation to the Newton-Raphson
+algorithm based on a so-called generalized Bernoulli density. The
+Newton-Raphson algorithm and its approximation have been applied to synthetic
+data, benchmark, and real-world multiclass classification tasks. For
+comparison, the IRLS algorithm and a quasi-Newton algorithm called BFGS
+have also been applied to the same tasks. Simulation results have shown that
+the use of the proposed learning algorithms avoids the instability
+problem and makes the ME architecture produce the good performance in
+multiclass classification. In particular, our approximation
+algorithm leads to fast learning. In addition, the limitation of our
+approximation algorithm is also empirically investigated in this paper.
+
+<br>
+<br>
+<hr>
+<div><p>Full text: <a href="nn99.pdf">nn99.pdf</a>.</p></div>
+<hr>
+
+</article>
+</main>
+<footer class="site-footer"><a href="#top">Back to top <span aria-hidden="true">↑</span></a></footer>
+</div></body></html>

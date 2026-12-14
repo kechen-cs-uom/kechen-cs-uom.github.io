@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multi-Label Zero-Shot Human Action Recognition via Joint Latent Ranking Embedding | Ke Chen</title>
+<link rel="stylesheet" href="../includes/site.css">
+<link rel="canonical" href="https://kechen-cs-uom.github.io/MLZSHAR/index.html">
+</head><body class="detail-page" id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="site-shell">
+<header class="site-header">
+<a class="university-mark" href="https://www.manchester.ac.uk/"><img src="../includes/logo.png" alt="The University of Manchester" width="169" height="71"></a>
+<div class="site-identity"><a class="site-name" href="../index.html">Ke Chen’s Homepage</a><p><a href="https://www.cs.manchester.ac.uk/">Department of Computer Science</a></p></div>
+</header>
+<nav class="primary-nav" aria-label="Main navigation"><ul><li><a href="../index.html">Home</a></li><li><a href="../teaching.html">Teaching</a></li><li><a aria-current="location" href="../research.html">Research Interests</a></li><li><a href="../publications.html">Publications</a></li><li><a href="../activity.html">Activities</a></li><li><a href="../students.html">Research Students</a></li><li><a href="../contacts.html">Contact</a></li></ul></nav>
+<main id="main" tabindex="-1"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a><span aria-hidden="true">/</span><a href="../research.html">Research Interests</a></nav>
+<article id="academic-content"><h1>Multi-Label Zero-Shot Human Action Recognition via Joint Latent Ranking Embedding </h1>
+			  
+              <div>
+						<h2>Introduction</h2>
+						<p>Human action recognition refers to automatic recognizing human actions from a video clip, which is one of the most challenging tasks in computer vision. Due to the fact that annotating video data is laborious and time-consuming, most of the existing works in human action recognition are limited to a number of small scale benchmark datasets where there are a small number of video clips associated with only a few human actions and a video clip often contains only a single action. In reality, however, there often exist multiple human actions in a video stream. Such a video stream is often weakly-annotated with a set of relevant human action labels at a global level rather than assigning each label to a specific video episode corresponding to a single action, which leads to a multi-label learning problem. Furthermore, there are a great number of meaningful human actions in reality but it would be extremely difficult, if not impossible, to collect/annotate video clips regarding all of various human actions, which leads to a zero-shot learning scenario. To the best of our knowledge, there is no work that has addressed all the above issues together in human action recognition. In this paper, we formulate a real-world  human action recognition task as a multi-label zero-shot learning problem and propose a framework to tackle this problem in a holistic way. Our framework holistically tackles the issue of unknown temporal boundaries between different actions for multi-label learning and exploits the side information regarding the semantic relationship between different human actions for knowledge transfer. As a result, our framework leads to a joint latent ranking embedding for multi-label zero-shot human action recognition. A novel neural architecture of two component models and an alternate learning algorithm are proposed to carry out the joint latent ranking embedding learning. Thus, multi-label zero-shot recognition is done by measuring relatedness scores of action labels to a test video clip in the joint latent visual and semantic embedding spaces. We evaluate our framework with different settings, including a novel data split scheme designed especially for evaluating multi-label zero-shot learning, on two weakly annotated multi-label human action datasets: Breakfast and Charades. The experimental results demonstrate the effectiveness of our framework in multi-label zero-shot human action recognition.</p>
+				</div>
+					<div>
+						<h2>Framework</h2>
+						<p><img src="image001.png" alt="Research framework diagram" width="670" loading="lazy"></p>
+
+					</div>
+					<div>
+						<h2>Datasets and Splits</h2>
+                      <p>We conducted experiments on two datasets, Breakfast and Charades, using two data-splitting settings: instance-first and label-first. Both settings simulate zero-shot human action recognition scenarios. Details of these settings are provided in our paper.</p></div>
+                    
+                    <div>
+                        <h2>Experimental Results</h2>
+                        <p><img src="image003.png" alt="Research figure: image003" width="670" loading="lazy"></p>
+                        <p><img src="image004.png" alt="Research figure: image004" width="670" loading="lazy"></p>
+                        <p><img src="image005.png" alt="Research figure: image005" width="670" loading="lazy"></p>
+                        <p><img src="image006.png" alt="Research figure: image006" width="670" loading="lazy"></p>
+                        <p><img src="image007.png" alt="Research figure: image007" width="670" loading="lazy"></p>
+                    </div>
+                  
+                <div> 
+                  <h2>Contact</h2>
+                  <p>We welcome comments. Please contact <a href="mailto:qian.wang173@hotmail.com">Qian Wang</a> and <a href="mailto:Ke.Chen@manchester.ac.uk">Ke Chen</a>.</p>
+                  
+                </div>
+                
+                
+                <div>
+                  <h2>Related Papers</h2>
+<p>Wang,   Q., &amp; Chen, K. (2020). Multi-Label Zero-Shot Human Action Recognition via Joint Latent Ranking Embedding. <em>Neural Networks</em> 122(2): 1-23.  
+[<a href="../publication/nn2019_abs.html">Article</a>]</p>  
+                <p>Wang,   Q., &amp; Chen, K. (2017). Multi-Label Zero-Shot Human Action Recognition via Joint Latent Embedding. <em>arXiv</em><em> preprint arXiv:1709.05107</em>. 
+[<a href="http://arxiv.org/abs/1709.05107">Paper</a>]</p>                      
+                </div>
+                
+					<br>
+			  </article>
+</main>
+<footer class="site-footer"><a href="#top">Back to top <span aria-hidden="true">↑</span></a></footer>
+</div></body></html>

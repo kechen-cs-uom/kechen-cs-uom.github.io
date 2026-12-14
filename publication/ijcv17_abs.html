@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zero-Shot Visual Recognition via Bidirectional Latent Embedding | Ke Chen</title>
+<link rel="stylesheet" href="../includes/site.css">
+<link rel="canonical" href="https://kechen-cs-uom.github.io/publication/ijcv17_abs.html">
+</head><body class="paper-page" id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="site-shell">
+<header class="site-header">
+<a class="university-mark" href="https://www.manchester.ac.uk/"><img src="../includes/logo.png" alt="The University of Manchester" width="169" height="71"></a>
+<div class="site-identity"><a class="site-name" href="../index.html">Ke Chen’s Homepage</a><p><a href="https://www.cs.manchester.ac.uk/">Department of Computer Science</a></p></div>
+</header>
+<nav class="primary-nav" aria-label="Main navigation"><ul><li><a href="../index.html">Home</a></li><li><a href="../teaching.html">Teaching</a></li><li><a href="../research.html">Research Interests</a></li><li><a aria-current="location" href="../publications.html">Publications</a></li><li><a href="../activity.html">Activities</a></li><li><a href="../students.html">Research Students</a></li><li><a href="../contacts.html">Contact</a></li></ul></nav>
+<main id="main" tabindex="-1"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a><span aria-hidden="true">/</span><a href="../publications.html">Publications</a></nav>
+<article id="academic-content"><hr>
+<aside aria-label="Copyright notice">
+<b>NOTE</b>: These materials are made available for the timely dissemination of academic and technical work.
+Copyright and all other rights are reserved by the authors and/or other copyright holders.
+Personal use of these materials is permitted. Anyone using the materials or the information they contain
+is expected to comply with the applicable copyright terms and restrictions.
+</aside>
+<hr>
+
+<br>
+<hr>
+<h1><strong>
+Zero-Shot Visual Recognition via Bidirectional Latent Embedding
+</strong></h1>
+<hr>
+<br>
+<h2 class="section-label">ABSTRACT</h2>
+<br>
+
+Zero-shot learning for visual recognition, e.g.,
+object and action recognition, has recently attracted a lot
+of attention. However, it still remains challenging in bridging
+the semantic gap between visual features and their underlying
+semantics and transferring knowledge to semantic
+categories unseen during learning. Unlike most of the existing
+zero-shot visual recognition methods, we propose a
+stagewise bidirectional latent embedding framework to two
+subsequent learning stages for zero-shot visual recognition.
+In the bottom-up stage, a latent embedding space is first
+created by exploring the topological and labeling information
+underlying training data of known classes via a proper
+supervised subspace learning algorithm and the latent embedding
+of training data are used to form landmarks that
+guide embedding semantics underlying unseen classes into
+this learned latent space. In the top-down stage, semantic
+representations of unseen-class labels in a given label vocabulary
+are then embedded to the same latent space to preserve
+the semantic relatedness between all different classes
+via our proposed semi-supervised Sammon mapping with
+the guidance of landmarks. Thus, the resultant latent embedding
+space allows for predicting the label of a test instance
+with a simple nearest-neighbor rule. To evaluate the effectiveness
+of the proposed framework, we have conducted extensive
+experiments on four benchmark datasets in object
+and action recognition, i.e., AwA, CUB-200-2011, UCF101
+and HMDB51. The experimental results under comparative
+studies demonstrate that our proposed approach yields the
+state-of-the-art performance under inductive and transductive
+settings.<br>
+<br>
+<hr>
+<div><p>Full text: <a href="ijcv17.pdf">IJCV2017.pdf</a>.</p><p>Supplementary materials: <a href="ijcv17-supplement.pdf">IJCV2017_Supplement.pdf</a>.</p><p>Further information: <a href="../BiDiLEL/index.html">Project Website</a>.</p></div>
+<hr>
+
+</article>
+</main>
+<footer class="site-footer"><a href="#top">Back to top <span aria-hidden="true">↑</span></a></footer>
+</div></body></html>

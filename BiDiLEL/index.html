@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zero-Shot Visual Recognition via Bidirectional Latent Embedding | Ke Chen</title>
+<link rel="stylesheet" href="../includes/site.css">
+<link rel="canonical" href="https://kechen-cs-uom.github.io/BiDiLEL/index.html">
+</head><body class="detail-page" id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="site-shell">
+<header class="site-header">
+<a class="university-mark" href="https://www.manchester.ac.uk/"><img src="../includes/logo.png" alt="The University of Manchester" width="169" height="71"></a>
+<div class="site-identity"><a class="site-name" href="../index.html">Ke Chen’s Homepage</a><p><a href="https://www.cs.manchester.ac.uk/">Department of Computer Science</a></p></div>
+</header>
+<nav class="primary-nav" aria-label="Main navigation"><ul><li><a href="../index.html">Home</a></li><li><a href="../teaching.html">Teaching</a></li><li><a aria-current="location" href="../research.html">Research Interests</a></li><li><a href="../publications.html">Publications</a></li><li><a href="../activity.html">Activities</a></li><li><a href="../students.html">Research Students</a></li><li><a href="../contacts.html">Contact</a></li></ul></nav>
+<main id="main" tabindex="-1"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a><span aria-hidden="true">/</span><a href="../research.html">Research Interests</a></nav>
+<article id="academic-content"><h1>Zero-Shot Visual Recognition via   Bidirectional Latent Embedding </h1>
+
+			                <div>
+
+						<h2>Introduction</h2>
+						<p>Zero-shot  learning for visual recognition, e.g., object and action recognition, has recently attracted a lot of attention.   However, it still remains challenging in bridging the semantic gap between visual features and their underlying semantics and transferring knowledge to  semantic categories unseen during learning. Existing approaches to zero-shot visual recognition may be grouped into three categories: direct mappings from visual features to semantic representations; embeddings of visual features and semantic representations into a common latent space; and the transfer of model parameters learned from training data to models for unseen classes.</p>
+<p>In this project, we explore zero-shot visual recognition by explicitly bridging the semantic gap. Our approach differs from existing zero-shot visual recognition methods by using a stagewise bidirectional latent embedding framework with two successive learning stages. In the bottom-up stage, we first create a latent embedding space by using supervised locality preserving projection to capture the topological and labelling information in training data from known classes. The resulting latent representations form landmarks that guide the embedding of semantic representations for unseen classes into this space. In the top-down stage, we project semantic representations for unseen classes into the latent space using semi-supervised Sammon mapping with landmarks to preserve semantic relatedness. Labels for test instances can then be predicted using a simple nearest-neighbour rule.</p>
+<p>We evaluated the proposed framework on four benchmark datasets for object and action recognition: AwA, CUB-200-2011, UCF101 and HMDB51. In these comparative experiments, the proposed approach achieved state-of-the-art performance. The average per-class accuracies under the inductive and transductive settings, respectively, are 79.2% and 95.1% on AwA, 50.0% and 63.2% on CUB-200-2011, and 20.4% and 20.7% on HMDB51. On UCF101, the corresponding accuracies are 22.8% and 32.0% for the 51/50 split, and 43.5% and 58.1% for the 80/21 split.</p>
+				</div>
+					<div>
+						<h2>Framework</h2>
+						<p><img src="images/framework.png" alt="Research framework diagram" width="650" loading="lazy"></p>
+						<p><img src="images/caption.png" alt="Caption explaining the bidirectional latent embedding framework" width="650" loading="lazy"></p>
+
+					</div>
+					
+
+					
+					<div>
+						<h2>Data and Splits</h2>
+                      <p>We conducted experiments on four datasets: AwA, CUB-200-2011, UCF101 and HMDB51. We used the standard 40/10 split for AwA and the standard 100/50/50 split for CUB-200-2011, together with 30 randomly generated splits for each of the 51/50 and 80/21 settings on UCF101 and 30 randomly generated 26/25 splits for HMDB51. The UCF101 (51/50) and HMDB51 splits came from Xun Xu's website; we generated the UCF101 (80/21) splits ourselves.</p></div>
+                    
+ <div> 
+                  <h2> Additional Experimental Results </h2>
+<p>There are 30 training/test splits for each of the UCF101 (51/50), UCF101 (80/21) and HMDB51 settings. Classwise cross-validation must therefore be conducted independently for each split and each combination of visual and semantic representations. <a href="Supplement_bidilel.pdf">Detailed experimental results</a> are provided for all 30 splits of each dataset under the different settings.</p>
+             
+</div>
+        
+                  
+                <div> 
+                  <h2>Contact</h2>
+                  
+                  <p>We welcome comments. Please contact <a href="mailto:qian.wang173@hotmail.com">Qian Wang</a> and <a href="mailto:Ke.Chen@manchester.ac.uk">Ke Chen</a>.</p>
+                </div>
+                
+                
+                <div>
+                  <h2>Related Paper</h2>
+                <p>Wang,   Q. and Chen, K. (2017):  <a href="../publication/ijcv17_abs.html">Zero-shot visual recognition via bidirectional latent   embedding</a>. International Journal of Computer Vision 124(3): 356--383.    </p>            
+                </div>
+                
+					<br>
+			  </article>
+</main>
+<footer class="site-footer"><a href="#top">Back to top <span aria-hidden="true">↑</span></a></footer>
+</div></body></html>
