@@ -25,9 +25,3 @@ The owner's December 2026 cleanup removes datasets, source-code/software downloa
 Old standalone project pages now use the same responsive presentation. The `CP-FPS.html` and `CP-Mario.html` aliases lead to their research descriptions. The supplied Quake research description replaces the obsolete external game-service redirect. The custom 404 page provides ordinary navigation for missing or retired URLs.
 
 Keep the original uploaded university archive as a private backup. It contains legacy administrative and request records and must never be uploaded wholesale to a public repository.
-
-## Language revision
-
-The 14 December 2026 language revision improves clarity, grammar and British English throughout the editable website text. It retains the academic organisation and all historical academic information. Published titles, abstracts, keywords and references are protected, including abstract text reproduced on project pages and the archived IJCNN 2011 tutorial programme text. The publication-page copyright notice and resource-link instructions are website framing rather than paper text.
-
-The two authorised consistency corrections are the UCF101 80/21 split in the BiDiLEL project description and the displayed identifier arXiv:1709.05107 for the multi-label zero-shot human action recognition report. Its unversioned link follows the current arXiv version. The separate alternative semantic representations report remains arXiv:1706.09317. Paper PDFs are unchanged.
