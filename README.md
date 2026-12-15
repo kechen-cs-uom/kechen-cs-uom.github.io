@@ -1,4 +1,6 @@
-# Ke Chen — academic homepage
+# Ke Chen — Academic Homepage
+
+This is an updated version of my academic homepage migrated from the one (https://staff.cs.manchester.ac.uk/~kechen/) hosted in a retired server in Department of Computer Science, University of Manchester.
 
 ## Review the website
 
