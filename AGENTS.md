@@ -12,5 +12,5 @@ This is Ke Chen's academic homepage, prepared for https://kechen-cs-uom.github.i
 - Never include administrative credentials, download passwords, request/visitor records or the original public_html.zip in the public repository.
 - Preserve scientific descriptions that mention datasets, code, authentication, tracking or maps as research topics. Such wording is not a website feature and must not be deleted by keyword.
 - Check all retained HTML pages, local links/fragments, figures, PDF integrity and desktop/mobile rendering after changes. Include older unlinked academic pages in checks.
-- Footer dates describe the supplied academic content, not deployment dates. Change dates only when the associated academic information is updated.
+- Do not display page-update history, last-updated dates or page-maintenance timestamps. The owner requested complete removal of this feature on 15 December 2026. Preserve academic dates, publication years and other dates that form part of the substantive website content.
 - Maintain publication authorization and the environment's access controls. Preparing a file package is not public publication.
